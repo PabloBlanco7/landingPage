@@ -1,0 +1,123 @@
+*{
+  margin: 0px;
+  padding-top: 0%;
+  padding-bottom: 0%;
+}
+
+.body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f9ff;
+}
+
+/* Navegación */
+.navbar {
+  background-color: #f4f9ff;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.nav-left {
+  float: left;
+}
+
+.nav-right {
+  float: right;
+}
+
+.titulo {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+  line-height: 40px;
+}
+
+.logo {
+  vertical-align: middle;
+  height: 30px;
+  margin-right: 10px;
+}
+
+.nav-links {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #666;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 40px;
+}
+
+.signup-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 20px;
+}
+
+.contenidoppl{
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Sección principal */
+.main {
+  padding: 60px 20px;
+  overflow: hidden;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.left-section {
+  width: 40%;
+  float: left;
+  margin-top: 15%;
+}
+
+.right-section {
+  width: 50%;
+  float: right;
+  text-align: center;
+}
+
+.headline {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.cta-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.image-container img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* Responsivo básico */
+@media screen and (max-width: 768px) {
+  .nav-left, .nav-right,
+  .left-section, .right-section {
+    float: none;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links, .signup-btn {
+    display: absolute;
+    margin: 10px 5px;
+  }
+}
